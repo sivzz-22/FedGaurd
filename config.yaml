@@ -145,6 +145,23 @@ preprocessing:
   # Minimum acceptable samples per class across the full processed dataset.
   min_samples_per_class: 500
 
+partitioning:
+  dataset_source: "full" # "full", "dev_100k", or "dev_300k"
+  num_clients: 5
+  default_alpha: 0.5
+  alphas:
+    - 1.0
+    - 0.5
+    - 0.1
+  seed: 42
+  min_client_samples_train: 500
+  min_client_samples_eval: 50
+  max_retries: 20
+  val_seed_offset: 1000
+  test_seed_offset: 2000
+  output_dir: "data/processed/client_partitions"
+  figures_dir: "reports/figures"
+
 hardware:
   device: "auto" # "auto" (cuda if available else cpu), "cuda", or "cpu"
   num_clients: 5

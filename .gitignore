@@ -13,11 +13,12 @@ __pycache__/
 data/raw/*.csv
 data/raw/*.part
 
-# Processed binary arrays & subsets (reproduce via scripts/run_preprocessing.py)
+# Processed binary arrays & subsets (reproduce via scripts/run_preprocessing.py / run_partitioning.py)
 data/processed/*.npy
 data/processed/*.dat
 data/processed/subsets/
 data/processed/artifacts/*.joblib
+data/processed/client_partitions/**/*.npz
 
 # Model checkpoints & runtime logs (generated during training phases)
 models/*.pt

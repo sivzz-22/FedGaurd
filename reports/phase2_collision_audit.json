@@ -1,0 +1,245 @@
+{
+  "total_removed_val": 64,
+  "total_removed_test": 87,
+  "total_removed": 151,
+  "causes": {
+    "collapsed_by_float32_rounding_after_scaling": 151
+  },
+  "same_label_matches": 151,
+  "different_label_matches": 0,
+  "label_pair_counts": {
+    "BENIGN vs BENIGN": 119,
+    "DoS vs DoS": 32
+  },
+  "columns_differing_before_imputation_collapse": {},
+  "columns_differing_before_float32_rounding": {
+    "Fwd Packets/s": 90,
+    "Flow Packets/s": 88,
+    "Flow IAT Std": 44,
+    "Fwd IAT Std": 40,
+    "Flow Bytes/s": 39,
+    "Flow Duration": 7,
+    "Bwd Packets/s": 4
+  },
+  "max_abs_scaled_f64_diff_for_rounding_cases": 2.264e-07,
+  "median_abs_scaled_f64_diff_for_rounding_cases": 0.0,
+  "dataset_modified": false,
+  "examples": [
+    {
+      "removed_from": "val",
+      "matched_in": "train",
+      "cause": "collapsed_by_float32_rounding_after_scaling",
+      "removed_label": "BENIGN",
+      "matched_label": "BENIGN",
+      "differing_raw_features": [
+        {
+          "feature": "Flow Packets/s",
+          "removed_raw": 0.031216010451316833,
+          "matched_raw": 0.031216008588671684,
+          "train_median": 66.52386474609375,
+          "abs_diff_scaled_f64": 9.159339953157541e-15
+        },
+        {
+          "feature": "Fwd Packets/s",
+          "removed_raw": 0.031216010451316833,
+          "matched_raw": 0.031216008588671684,
+          "train_median": 36.14152908325195,
+          "abs_diff_scaled_f64": 9.575673587391975e-15
+        }
+      ]
+    },
+    {
+      "removed_from": "val",
+      "matched_in": "train",
+      "cause": "collapsed_by_float32_rounding_after_scaling",
+      "removed_label": "BENIGN",
+      "matched_label": "BENIGN",
+      "differing_raw_features": [
+        {
+          "feature": "Flow IAT Std",
+          "removed_raw": 1.6514456272125244,
+          "matched_raw": 1.7056057453155518,
+          "train_median": 13427.0185546875,
+          "abs_diff_scaled_f64": 6.383066575299523e-09
+        },
+        {
+          "feature": "Fwd IAT Std",
+          "removed_raw": 1.6514456272125244,
+          "matched_raw": 1.7056057453155518,
+          "train_median": 0.0,
+          "abs_diff_scaled_f64": 5.321028284654972e-09
+        }
+      ]
+    },
+    {
+      "removed_from": "val",
+      "matched_in": "train",
+      "cause": "collapsed_by_float32_rounding_after_scaling",
+      "removed_label": "BENIGN",
+      "matched_label": "BENIGN",
+      "differing_raw_features": [
+        {
+          "feature": "Flow IAT Std",
+          "removed_raw": 47.542964935302734,
+          "matched_raw": 47.54296112060547,
+          "train_median": 13427.0185546875,
+          "abs_diff_scaled_f64": 4.4958481382195714e-13
+        }
+      ]
+    },
+    {
+      "removed_from": "val",
+      "matched_in": "train",
+      "cause": "collapsed_by_float32_rounding_after_scaling",
+      "removed_label": "BENIGN",
+      "matched_label": "BENIGN",
+      "differing_raw_features": [
+        {
+          "feature": "Flow Packets/s",
+          "removed_raw": 0.031214196234941483,
+          "matched_raw": 0.031214194372296333,
+          "train_median": 66.52386474609375,
+          "abs_diff_scaled_f64": 9.159339953157541e-15
+        },
+        {
+          "feature": "Fwd Packets/s",
+          "removed_raw": 0.031214196234941483,
+          "matched_raw": 0.031214194372296333,
+          "train_median": 36.14152908325195,
+          "abs_diff_scaled_f64": 9.603429163007604e-15
+        }
+      ]
+    },
+    {
+      "removed_from": "val",
+      "matched_in": "train",
+      "cause": "collapsed_by_float32_rounding_after_scaling",
+      "removed_label": "BENIGN",
+      "matched_label": "BENIGN",
+      "differing_raw_features": [
+        {
+          "feature": "Flow Packets/s",
+          "removed_raw": 0.031210264191031456,
+          "matched_raw": 0.031210266053676605,
+          "train_median": 66.52386474609375,
+          "abs_diff_scaled_f64": 9.159339953157541e-15
+        },
+        {
+          "feature": "Fwd Packets/s",
+          "removed_raw": 0.031210264191031456,
+          "matched_raw": 0.031210266053676605,
+          "train_median": 36.14152908325195,
+          "abs_diff_scaled_f64": 9.575673587391975e-15
+        }
+      ]
+    },
+    {
+      "removed_from": "val",
+      "matched_in": "train",
+      "cause": "collapsed_by_float32_rounding_after_scaling",
+      "removed_label": "BENIGN",
+      "matched_label": "BENIGN",
+      "differing_raw_features": [
+        {
+          "feature": "Flow Packets/s",
+          "removed_raw": 0.03122078999876976,
+          "matched_raw": 0.03122078813612461,
+          "train_median": 66.52386474609375,
+          "abs_diff_scaled_f64": 9.159339953157541e-15
+        },
+        {
+          "feature": "Fwd Packets/s",
+          "removed_raw": 0.03122078999876976,
+          "matched_raw": 0.03122078813612461,
+          "train_median": 36.14152908325195,
+          "abs_diff_scaled_f64": 9.575673587391975e-15
+        }
+      ]
+    },
+    {
+      "removed_from": "val",
+      "matched_in": "train",
+      "cause": "collapsed_by_float32_rounding_after_scaling",
+      "removed_label": "BENIGN",
+      "matched_label": "BENIGN",
+      "differing_raw_features": [
+        {
+          "feature": "Flow IAT Std",
+          "removed_raw": 47.542964935302734,
+          "matched_raw": 47.54296112060547,
+          "train_median": 13427.0185546875,
+          "abs_diff_scaled_f64": 4.4958481382195714e-13
+        }
+      ]
+    },
+    {
+      "removed_from": "val",
+      "matched_in": "train",
+      "cause": "collapsed_by_float32_rounding_after_scaling",
+      "removed_label": "BENIGN",
+      "matched_label": "BENIGN",
+      "differing_raw_features": [
+        {
+          "feature": "Flow Packets/s",
+          "removed_raw": 0.06246378645300865,
+          "matched_raw": 0.06246379017829895,
+          "train_median": 66.52386474609375,
+          "abs_diff_scaled_f64": 1.8318679906315083e-14
+        },
+        {
+          "feature": "Fwd Packets/s",
+          "removed_raw": 0.06246378645300865,
+          "matched_raw": 0.06246379017829895,
+          "train_median": 36.14152908325195,
+          "abs_diff_scaled_f64": 1.915134717478395e-14
+        }
+      ]
+    },
+    {
+      "removed_from": "val",
+      "matched_in": "train",
+      "cause": "collapsed_by_float32_rounding_after_scaling",
+      "removed_label": "BENIGN",
+      "matched_label": "BENIGN",
+      "differing_raw_features": [
+        {
+          "feature": "Flow Packets/s",
+          "removed_raw": 0.03123040683567524,
+          "matched_raw": 0.03123040869832039,
+          "train_median": 66.52386474609375,
+          "abs_diff_scaled_f64": 9.159339953157541e-15
+        },
+        {
+          "feature": "Fwd Packets/s",
+          "removed_raw": 0.03123040683567524,
+          "matched_raw": 0.03123040869832039,
+          "train_median": 36.14152908325195,
+          "abs_diff_scaled_f64": 9.603429163007604e-15
+        }
+      ]
+    },
+    {
+      "removed_from": "val",
+      "matched_in": "train",
+      "cause": "collapsed_by_float32_rounding_after_scaling",
+      "removed_label": "BENIGN",
+      "matched_label": "BENIGN",
+      "differing_raw_features": [
+        {
+          "feature": "Flow Packets/s",
+          "removed_raw": 0.03122294507920742,
+          "matched_raw": 0.03122294694185257,
+          "train_median": 66.52386474609375,
+          "abs_diff_scaled_f64": 9.159339953157541e-15
+        },
+        {
+          "feature": "Fwd Packets/s",
+          "removed_raw": 0.03122294507920742,
+          "matched_raw": 0.03122294694185257,
+          "train_median": 36.14152908325195,
+          "abs_diff_scaled_f64": 9.603429163007604e-15
+        }
+      ]
+    }
+  ]
+}
