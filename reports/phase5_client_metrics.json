@@ -1,0 +1,1018 @@
+{
+  "alpha": 0.5,
+  "num_clients": 5,
+  "seed": 42,
+  "local_epochs": 1,
+  "batch_size": 32,
+  "device": "cuda",
+  "global_init_hash": "8271e17c449d2999a59097cb9086eb4f0536640bbd9d56d4c95d5c656c6183b0",
+  "init_checkpoint_path": "models/phase5/alpha_0.5/init_model.pt",
+  "all_init_hashes_identical": true,
+  "unique_final_hashes": 5,
+  "all_weights_changed": true,
+  "total_runtime_seconds": 228.92,
+  "resource_usage": {
+    "peak_process_rss_mb": 2774.53,
+    "peak_gpu_allocated_mb": 22.8,
+    "peak_gpu_reserved_mb": 46.0,
+    "system_total_ram_gb": 7.34,
+    "system_available_ram_gb": 0.69,
+    "total_runtime_seconds": 228.92
+  },
+  "compatibility": {
+    "all_compatible": true,
+    "num_clients_checked": 5,
+    "num_state_tensors": 22,
+    "expected_num_classes": 7,
+    "issues": [],
+    "per_client": [
+      {
+        "client_id": 0,
+        "compatible": true,
+        "keys_match": true,
+        "shape_mismatches": [],
+        "dtype_mismatches": [],
+        "all_finite": true,
+        "classifier_output_dim": 7
+      },
+      {
+        "client_id": 1,
+        "compatible": true,
+        "keys_match": true,
+        "shape_mismatches": [],
+        "dtype_mismatches": [],
+        "all_finite": true,
+        "classifier_output_dim": 7
+      },
+      {
+        "client_id": 2,
+        "compatible": true,
+        "keys_match": true,
+        "shape_mismatches": [],
+        "dtype_mismatches": [],
+        "all_finite": true,
+        "classifier_output_dim": 7
+      },
+      {
+        "client_id": 3,
+        "compatible": true,
+        "keys_match": true,
+        "shape_mismatches": [],
+        "dtype_mismatches": [],
+        "all_finite": true,
+        "classifier_output_dim": 7
+      },
+      {
+        "client_id": 4,
+        "compatible": true,
+        "keys_match": true,
+        "shape_mismatches": [],
+        "dtype_mismatches": [],
+        "all_finite": true,
+        "classifier_output_dim": 7
+      }
+    ],
+    "parameter_specs": {
+      "feature_extractor.0.weight": {
+        "shape": [
+          32,
+          1,
+          3
+        ],
+        "dtype": "torch.float32"
+      },
+      "feature_extractor.1.weight": {
+        "shape": [
+          32
+        ],
+        "dtype": "torch.float32"
+      },
+      "feature_extractor.1.bias": {
+        "shape": [
+          32
+        ],
+        "dtype": "torch.float32"
+      },
+      "feature_extractor.1.running_mean": {
+        "shape": [
+          32
+        ],
+        "dtype": "torch.float32"
+      },
+      "feature_extractor.1.running_var": {
+        "shape": [
+          32
+        ],
+        "dtype": "torch.float32"
+      },
+      "feature_extractor.1.num_batches_tracked": {
+        "shape": [],
+        "dtype": "torch.int64"
+      },
+      "feature_extractor.4.weight": {
+        "shape": [
+          64,
+          32,
+          3
+        ],
+        "dtype": "torch.float32"
+      },
+      "feature_extractor.5.weight": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "feature_extractor.5.bias": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "feature_extractor.5.running_mean": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "feature_extractor.5.running_var": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "feature_extractor.5.num_batches_tracked": {
+        "shape": [],
+        "dtype": "torch.int64"
+      },
+      "feature_extractor.8.weight": {
+        "shape": [
+          64,
+          64,
+          3
+        ],
+        "dtype": "torch.float32"
+      },
+      "feature_extractor.9.weight": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "feature_extractor.9.bias": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "feature_extractor.9.running_mean": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "feature_extractor.9.running_var": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "feature_extractor.9.num_batches_tracked": {
+        "shape": [],
+        "dtype": "torch.int64"
+      },
+      "feature_extractor.13.weight": {
+        "shape": [
+          64,
+          256
+        ],
+        "dtype": "torch.float32"
+      },
+      "feature_extractor.13.bias": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "classifier.weight": {
+        "shape": [
+          7,
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "classifier.bias": {
+        "shape": [
+          7
+        ],
+        "dtype": "torch.float32"
+      }
+    }
+  },
+  "clients": [
+    {
+      "client_id": 0,
+      "alpha": 0.5,
+      "client_seed": 42,
+      "num_train_samples": 197657,
+      "num_val_samples": 12015,
+      "local_epochs": 1,
+      "train_class_counts": {
+        "BENIGN": 162031,
+        "DDoS": 3139,
+        "DoS": 26072,
+        "PortScan": 4666,
+        "BruteForce": 1203,
+        "WebAttack": 3,
+        "Bot": 543
+      },
+      "val_class_counts": {
+        "BENIGN": 9482,
+        "DDoS": 390,
+        "DoS": 1815,
+        "PortScan": 208,
+        "BruteForce": 104,
+        "WebAttack": 8,
+        "Bot": 8
+      },
+      "missing_train_classes": [],
+      "missing_val_classes": [],
+      "initial_weight_hash": "8271e17c449d2999a59097cb9086eb4f0536640bbd9d56d4c95d5c656c6183b0",
+      "final_weight_hash": "5c439fb541e3b55535b65b10f06113d994df0b9d65534f891d5b5f2f714d2763",
+      "weights_changed": true,
+      "parameter_deltas": {
+        "total_l2_delta": 21.82369,
+        "feature_extractor_l2_delta": 21.566273,
+        "classifier_head_l2_delta": 3.342053,
+        "per_class_classifier_row_l2_delta": {
+          "0": 0.537808,
+          "1": 1.453988,
+          "2": 0.824986,
+          "3": 1.178035,
+          "4": 1.497288,
+          "5": 1.299541,
+          "6": 1.663416
+        },
+        "per_layer_l2_delta": {
+          "feature_extractor.0.weight": 0.783787,
+          "feature_extractor.1.weight": 1.077179,
+          "feature_extractor.1.bias": 0.624842,
+          "feature_extractor.1.running_mean": 0.010456,
+          "feature_extractor.1.running_var": 4.250945,
+          "feature_extractor.4.weight": 5.816403,
+          "feature_extractor.5.weight": 1.21237,
+          "feature_extractor.5.bias": 0.912384,
+          "feature_extractor.5.running_mean": 9.086564,
+          "feature_extractor.5.running_var": 9.06385,
+          "feature_extractor.8.weight": 8.288161,
+          "feature_extractor.9.weight": 1.682646,
+          "feature_extractor.9.bias": 0.494513,
+          "feature_extractor.9.running_mean": 7.691493,
+          "feature_extractor.9.running_var": 4.160316,
+          "feature_extractor.13.weight": 9.784539,
+          "feature_extractor.13.bias": 0.206349,
+          "classifier.weight": 3.339041,
+          "classifier.bias": 0.141861
+        }
+      },
+      "epoch_history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.091349,
+          "train_accuracy": 0.964823,
+          "val_loss": 0.058977,
+          "val_accuracy": 0.974449,
+          "val_macro_f1_present": 0.719369,
+          "val_macro_f1_all7": 0.719369,
+          "epoch_seconds": 32.63
+        }
+      ],
+      "final_val_accuracy": 0.974449,
+      "final_val_loss": 0.058977,
+      "final_val_macro_f1_present": 0.719369,
+      "final_val_precision_macro_present": 0.811231,
+      "final_val_recall_macro_present": 0.69235,
+      "final_val_macro_f1_all7": 0.719369,
+      "present_val_classes": [
+        "BENIGN",
+        "DDoS",
+        "DoS",
+        "PortScan",
+        "BruteForce",
+        "WebAttack",
+        "Bot"
+      ],
+      "zero_support_val_classes": [],
+      "per_class_val_metrics": {
+        "BENIGN": {
+          "class_id": 0,
+          "precision": 0.978624,
+          "recall": 0.98977,
+          "f1": 0.984165,
+          "support": 9482
+        },
+        "DDoS": {
+          "class_id": 1,
+          "precision": 1.0,
+          "recall": 0.953846,
+          "f1": 0.976378,
+          "support": 390
+        },
+        "DoS": {
+          "class_id": 2,
+          "precision": 0.967945,
+          "recall": 0.93168,
+          "f1": 0.949467,
+          "support": 1815
+        },
+        "PortScan": {
+          "class_id": 3,
+          "precision": 0.806122,
+          "recall": 0.759615,
+          "f1": 0.782178,
+          "support": 208
+        },
+        "BruteForce": {
+          "class_id": 4,
+          "precision": 0.925926,
+          "recall": 0.961538,
+          "f1": 0.943396,
+          "support": 104
+        },
+        "WebAttack": {
+          "class_id": 5,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 8
+        },
+        "Bot": {
+          "class_id": 6,
+          "precision": 1.0,
+          "recall": 0.25,
+          "f1": 0.4,
+          "support": 8
+        }
+      },
+      "runtime_seconds": 32.63,
+      "hardware": {
+        "device": "cuda",
+        "process_rss_mb": 1802.92,
+        "system_total_ram_gb": 7.34,
+        "system_available_ram_gb": 0.59,
+        "gpu_name": "NVIDIA GeForce RTX 3050 Laptop GPU",
+        "gpu_total_vram_mb": 4095.5,
+        "gpu_free_vram_mb": 3227.7,
+        "gpu_peak_allocated_mb": 22.8,
+        "gpu_peak_reserved_mb": 46.0,
+        "peak_process_rss_mb": 1802.92
+      },
+      "checkpoint_path": "models/phase5/alpha_0.5/client_0.pt",
+      "checkpoint_size_kb": 151.62
+    },
+    {
+      "client_id": 1,
+      "alpha": 0.5,
+      "client_seed": 143,
+      "num_train_samples": 120133,
+      "num_val_samples": 48541,
+      "local_epochs": 1,
+      "train_class_counts": {
+        "BENIGN": 75859,
+        "DDoS": 13950,
+        "DoS": 2960,
+        "PortScan": 25524,
+        "BruteForce": 1606,
+        "WebAttack": 135,
+        "Bot": 99
+      },
+      "val_class_counts": {
+        "BENIGN": 43332,
+        "DDoS": 107,
+        "DoS": 4575,
+        "PortScan": 94,
+        "BruteForce": 390,
+        "WebAttack": 41,
+        "Bot": 2
+      },
+      "missing_train_classes": [],
+      "missing_val_classes": [],
+      "initial_weight_hash": "8271e17c449d2999a59097cb9086eb4f0536640bbd9d56d4c95d5c656c6183b0",
+      "final_weight_hash": "1d53d9d3b7954c0c40ce534c6d51b9c2322ec6b1f0f05c606f1b63a5da49ec41",
+      "weights_changed": true,
+      "parameter_deltas": {
+        "total_l2_delta": 17.866164,
+        "feature_extractor_l2_delta": 17.702688,
+        "classifier_head_l2_delta": 2.411361,
+        "per_class_classifier_row_l2_delta": {
+          "0": 0.528829,
+          "1": 0.852972,
+          "2": 0.652951,
+          "3": 0.91247,
+          "4": 1.239637,
+          "5": 0.743743,
+          "6": 1.20774
+        },
+        "per_layer_l2_delta": {
+          "feature_extractor.0.weight": 0.742249,
+          "feature_extractor.1.weight": 0.68863,
+          "feature_extractor.1.bias": 0.510365,
+          "feature_extractor.1.running_mean": 0.167946,
+          "feature_extractor.1.running_var": 4.644306,
+          "feature_extractor.4.weight": 4.262281,
+          "feature_extractor.5.weight": 0.932422,
+          "feature_extractor.5.bias": 0.571275,
+          "feature_extractor.5.running_mean": 7.150805,
+          "feature_extractor.5.running_var": 6.164631,
+          "feature_extractor.8.weight": 6.537343,
+          "feature_extractor.9.weight": 1.434101,
+          "feature_extractor.9.bias": 0.374301,
+          "feature_extractor.9.running_mean": 6.634033,
+          "feature_extractor.9.running_var": 5.217249,
+          "feature_extractor.13.weight": 8.111743,
+          "feature_extractor.13.bias": 0.195477,
+          "classifier.weight": 2.407486,
+          "classifier.bias": 0.136643
+        }
+      },
+      "epoch_history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.11133,
+          "train_accuracy": 0.969151,
+          "val_loss": 0.082051,
+          "val_accuracy": 0.971921,
+          "val_macro_f1_present": 0.576718,
+          "val_macro_f1_all7": 0.576718,
+          "epoch_seconds": 17.43
+        }
+      ],
+      "final_val_accuracy": 0.971921,
+      "final_val_loss": 0.082051,
+      "final_val_macro_f1_present": 0.576718,
+      "final_val_precision_macro_present": 0.566017,
+      "final_val_recall_macro_present": 0.686484,
+      "final_val_macro_f1_all7": 0.576718,
+      "present_val_classes": [
+        "BENIGN",
+        "DDoS",
+        "DoS",
+        "PortScan",
+        "BruteForce",
+        "WebAttack",
+        "Bot"
+      ],
+      "zero_support_val_classes": [],
+      "per_class_val_metrics": {
+        "BENIGN": {
+          "class_id": 0,
+          "precision": 0.985992,
+          "recall": 0.982761,
+          "f1": 0.984374,
+          "support": 43332
+        },
+        "DDoS": {
+          "class_id": 1,
+          "precision": 0.954545,
+          "recall": 0.981308,
+          "f1": 0.967742,
+          "support": 107
+        },
+        "DoS": {
+          "class_id": 2,
+          "precision": 0.993566,
+          "recall": 0.877596,
+          "f1": 0.931987,
+          "support": 4575
+        },
+        "PortScan": {
+          "class_id": 3,
+          "precision": 0.118926,
+          "recall": 0.989362,
+          "f1": 0.212329,
+          "support": 94
+        },
+        "BruteForce": {
+          "class_id": 4,
+          "precision": 0.909091,
+          "recall": 0.974359,
+          "f1": 0.940594,
+          "support": 390
+        },
+        "WebAttack": {
+          "class_id": 5,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 41
+        },
+        "Bot": {
+          "class_id": 6,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 2
+        }
+      },
+      "runtime_seconds": 17.43,
+      "hardware": {
+        "device": "cuda",
+        "process_rss_mb": 2177.52,
+        "system_total_ram_gb": 7.34,
+        "system_available_ram_gb": 0.67,
+        "gpu_name": "NVIDIA GeForce RTX 3050 Laptop GPU",
+        "gpu_total_vram_mb": 4095.5,
+        "gpu_free_vram_mb": 3229.7,
+        "gpu_peak_allocated_mb": 22.8,
+        "gpu_peak_reserved_mb": 44.0,
+        "peak_process_rss_mb": 2177.52
+      },
+      "checkpoint_path": "models/phase5/alpha_0.5/client_1.pt",
+      "checkpoint_size_kb": 151.62
+    },
+    {
+      "client_id": 2,
+      "alpha": 0.5,
+      "client_seed": 244,
+      "num_train_samples": 425082,
+      "num_val_samples": 182093,
+      "local_epochs": 1,
+      "train_class_counts": {
+        "BENIGN": 393210,
+        "DDoS": 16390,
+        "DoS": 238,
+        "PortScan": 14503,
+        "BruteForce": 59,
+        "WebAttack": 137,
+        "Bot": 545
+      },
+      "val_class_counts": {
+        "BENIGN": 149933,
+        "DDoS": 682,
+        "DoS": 20485,
+        "PortScan": 10926,
+        "BruteForce": 12,
+        "WebAttack": 0,
+        "Bot": 55
+      },
+      "missing_train_classes": [],
+      "missing_val_classes": [
+        "WebAttack"
+      ],
+      "initial_weight_hash": "8271e17c449d2999a59097cb9086eb4f0536640bbd9d56d4c95d5c656c6183b0",
+      "final_weight_hash": "d210d2e0dd5ce9c867028acfe8fe366741538c928a8603eacb4d35809fd5db1f",
+      "weights_changed": true,
+      "parameter_deltas": {
+        "total_l2_delta": 43.529903,
+        "feature_extractor_l2_delta": 43.341203,
+        "classifier_head_l2_delta": 4.048776,
+        "per_class_classifier_row_l2_delta": {
+          "0": 0.765268,
+          "1": 1.183028,
+          "2": 1.044495,
+          "3": 1.649738,
+          "4": 1.868198,
+          "5": 1.895044,
+          "6": 1.874415
+        },
+        "per_layer_l2_delta": {
+          "feature_extractor.0.weight": 0.917584,
+          "feature_extractor.1.weight": 1.361249,
+          "feature_extractor.1.bias": 0.613221,
+          "feature_extractor.1.running_mean": 0.112646,
+          "feature_extractor.1.running_var": 3.69685,
+          "feature_extractor.4.weight": 8.519908,
+          "feature_extractor.5.weight": 1.465673,
+          "feature_extractor.5.bias": 0.978735,
+          "feature_extractor.5.running_mean": 12.546375,
+          "feature_extractor.5.running_var": 35.121483,
+          "feature_extractor.8.weight": 11.983638,
+          "feature_extractor.9.weight": 1.355804,
+          "feature_extractor.9.bias": 0.844486,
+          "feature_extractor.9.running_mean": 10.166706,
+          "feature_extractor.9.running_var": 3.222206,
+          "feature_extractor.13.weight": 11.617618,
+          "feature_extractor.13.bias": 0.460333,
+          "classifier.weight": 4.018088,
+          "classifier.bias": 0.497545
+        }
+      },
+      "epoch_history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.04359,
+          "train_accuracy": 0.982886,
+          "val_loss": 0.325321,
+          "val_accuracy": 0.934775,
+          "val_macro_f1_present": 0.487658,
+          "val_macro_f1_all7": 0.417993,
+          "epoch_seconds": 53.55
+        }
+      ],
+      "final_val_accuracy": 0.934775,
+      "final_val_loss": 0.325321,
+      "final_val_macro_f1_present": 0.487658,
+      "final_val_precision_macro_present": 0.530133,
+      "final_val_recall_macro_present": 0.545989,
+      "final_val_macro_f1_all7": 0.417993,
+      "present_val_classes": [
+        "BENIGN",
+        "DDoS",
+        "DoS",
+        "PortScan",
+        "BruteForce",
+        "Bot"
+      ],
+      "zero_support_val_classes": [
+        "WebAttack"
+      ],
+      "per_class_val_metrics": {
+        "BENIGN": {
+          "class_id": 0,
+          "precision": 0.93778,
+          "recall": 0.988562,
+          "f1": 0.962501,
+          "support": 149933
+        },
+        "DDoS": {
+          "class_id": 1,
+          "precision": 0.258935,
+          "recall": 0.998534,
+          "f1": 0.411232,
+          "support": 682
+        },
+        "DoS": {
+          "class_id": 2,
+          "precision": 1.0,
+          "recall": 0.756895,
+          "f1": 0.861628,
+          "support": 20485
+        },
+        "PortScan": {
+          "class_id": 3,
+          "precision": 0.984084,
+          "recall": 0.531942,
+          "f1": 0.690589,
+          "support": 10926
+        },
+        "BruteForce": {
+          "class_id": 4,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 12
+        },
+        "WebAttack": {
+          "class_id": 5,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        },
+        "Bot": {
+          "class_id": 6,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 55
+        }
+      },
+      "runtime_seconds": 53.55,
+      "hardware": {
+        "device": "cuda",
+        "process_rss_mb": 2674.87,
+        "system_total_ram_gb": 7.34,
+        "system_available_ram_gb": 0.72,
+        "gpu_name": "NVIDIA GeForce RTX 3050 Laptop GPU",
+        "gpu_total_vram_mb": 4095.5,
+        "gpu_free_vram_mb": 3229.7,
+        "gpu_peak_allocated_mb": 22.8,
+        "gpu_peak_reserved_mb": 44.0,
+        "peak_process_rss_mb": 2674.87
+      },
+      "checkpoint_path": "models/phase5/alpha_0.5/client_2.pt",
+      "checkpoint_size_kb": 151.62
+    },
+    {
+      "client_id": 3,
+      "alpha": 0.5,
+      "client_seed": 345,
+      "num_train_samples": 837431,
+      "num_val_samples": 113625,
+      "local_epochs": 1,
+      "train_class_counts": {
+        "BENIGN": 717677,
+        "DDoS": 16378,
+        "DoS": 93266,
+        "PortScan": 7679,
+        "BruteForce": 2316,
+        "WebAttack": 114,
+        "Bot": 1
+      },
+      "val_class_counts": {
+        "BENIGN": 108136,
+        "DDoS": 4499,
+        "DoS": 255,
+        "PortScan": 2,
+        "BruteForce": 614,
+        "WebAttack": 114,
+        "Bot": 5
+      },
+      "missing_train_classes": [],
+      "missing_val_classes": [],
+      "initial_weight_hash": "8271e17c449d2999a59097cb9086eb4f0536640bbd9d56d4c95d5c656c6183b0",
+      "final_weight_hash": "533ed361c55699f7721045a5598019f1ee256e0db909d565790554e19c944587",
+      "weights_changed": true,
+      "parameter_deltas": {
+        "total_l2_delta": 52.896167,
+        "feature_extractor_l2_delta": 52.409152,
+        "classifier_head_l2_delta": 7.161377,
+        "per_class_classifier_row_l2_delta": {
+          "0": 0.849134,
+          "1": 2.50238,
+          "2": 1.722689,
+          "3": 2.694012,
+          "4": 3.013767,
+          "5": 3.315053,
+          "6": 3.742279
+        },
+        "per_layer_l2_delta": {
+          "feature_extractor.0.weight": 1.340344,
+          "feature_extractor.1.weight": 1.993605,
+          "feature_extractor.1.bias": 0.53166,
+          "feature_extractor.1.running_mean": 0.114785,
+          "feature_extractor.1.running_var": 3.444284,
+          "feature_extractor.4.weight": 12.369095,
+          "feature_extractor.5.weight": 1.729892,
+          "feature_extractor.5.bias": 1.321697,
+          "feature_extractor.5.running_mean": 15.524142,
+          "feature_extractor.5.running_var": 39.100467,
+          "feature_extractor.8.weight": 17.077167,
+          "feature_extractor.9.weight": 1.573678,
+          "feature_extractor.9.bias": 2.360359,
+          "feature_extractor.9.running_mean": 13.506478,
+          "feature_extractor.9.running_var": 5.567177,
+          "feature_extractor.13.weight": 16.96892,
+          "feature_extractor.13.bias": 0.41202,
+          "classifier.weight": 7.138428,
+          "classifier.bias": 0.572859
+        }
+      },
+      "epoch_history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.042704,
+          "train_accuracy": 0.983029,
+          "val_loss": 0.022537,
+          "val_accuracy": 0.995098,
+          "val_macro_f1_present": 0.511875,
+          "val_macro_f1_all7": 0.511875,
+          "epoch_seconds": 101.33
+        }
+      ],
+      "final_val_accuracy": 0.995098,
+      "final_val_loss": 0.022537,
+      "final_val_macro_f1_present": 0.511875,
+      "final_val_precision_macro_present": 0.490811,
+      "final_val_recall_macro_present": 0.554846,
+      "final_val_macro_f1_all7": 0.511875,
+      "present_val_classes": [
+        "BENIGN",
+        "DDoS",
+        "DoS",
+        "PortScan",
+        "BruteForce",
+        "WebAttack",
+        "Bot"
+      ],
+      "zero_support_val_classes": [],
+      "per_class_val_metrics": {
+        "BENIGN": {
+          "class_id": 0,
+          "precision": 0.997678,
+          "recall": 0.997179,
+          "f1": 0.997429,
+          "support": 108136
+        },
+        "DDoS": {
+          "class_id": 1,
+          "precision": 0.997283,
+          "recall": 0.979106,
+          "f1": 0.988111,
+          "support": 4499
+        },
+        "DoS": {
+          "class_id": 2,
+          "precision": 0.478175,
+          "recall": 0.945098,
+          "f1": 0.635046,
+          "support": 255
+        },
+        "PortScan": {
+          "class_id": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 2
+        },
+        "BruteForce": {
+          "class_id": 4,
+          "precision": 0.962541,
+          "recall": 0.962541,
+          "f1": 0.962541,
+          "support": 614
+        },
+        "WebAttack": {
+          "class_id": 5,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 114
+        },
+        "Bot": {
+          "class_id": 6,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 5
+        }
+      },
+      "runtime_seconds": 101.33,
+      "hardware": {
+        "device": "cuda",
+        "process_rss_mb": 2456.51,
+        "system_total_ram_gb": 7.34,
+        "system_available_ram_gb": 0.99,
+        "gpu_name": "NVIDIA GeForce RTX 3050 Laptop GPU",
+        "gpu_total_vram_mb": 4095.5,
+        "gpu_free_vram_mb": 3229.7,
+        "gpu_peak_allocated_mb": 22.8,
+        "gpu_peak_reserved_mb": 44.0,
+        "peak_process_rss_mb": 2677.77
+      },
+      "checkpoint_path": "models/phase5/alpha_0.5/client_3.pt",
+      "checkpoint_size_kb": 151.62
+    },
+    {
+      "client_id": 4,
+      "alpha": 0.5,
+      "client_seed": 446,
+      "num_train_samples": 168322,
+      "num_val_samples": 18368,
+      "local_epochs": 1,
+      "train_class_counts": {
+        "BENIGN": 102294,
+        "DDoS": 39752,
+        "DoS": 12971,
+        "PortScan": 10807,
+        "BruteForce": 1222,
+        "WebAttack": 1097,
+        "Bot": 179
+      },
+      "val_class_counts": {
+        "BENIGN": 6,
+        "DDoS": 13524,
+        "DoS": 1899,
+        "PortScan": 2308,
+        "BruteForce": 253,
+        "WebAttack": 155,
+        "Bot": 223
+      },
+      "missing_train_classes": [],
+      "missing_val_classes": [],
+      "initial_weight_hash": "8271e17c449d2999a59097cb9086eb4f0536640bbd9d56d4c95d5c656c6183b0",
+      "final_weight_hash": "31900bfaadcadf75a6e70774149a6cafa4640abcbc407aa8bca13650ca6fb76d",
+      "weights_changed": true,
+      "parameter_deltas": {
+        "total_l2_delta": 20.546585,
+        "feature_extractor_l2_delta": 20.269505,
+        "classifier_head_l2_delta": 3.362933,
+        "per_class_classifier_row_l2_delta": {
+          "0": 0.659079,
+          "1": 1.061738,
+          "2": 1.006543,
+          "3": 1.30259,
+          "4": 1.686832,
+          "5": 1.123988,
+          "6": 1.71144
+        },
+        "per_layer_l2_delta": {
+          "feature_extractor.0.weight": 0.721194,
+          "feature_extractor.1.weight": 0.969339,
+          "feature_extractor.1.bias": 0.607351,
+          "feature_extractor.1.running_mean": 0.017558,
+          "feature_extractor.1.running_var": 4.316437,
+          "feature_extractor.4.weight": 5.413886,
+          "feature_extractor.5.weight": 1.35835,
+          "feature_extractor.5.bias": 0.840251,
+          "feature_extractor.5.running_mean": 8.556076,
+          "feature_extractor.5.running_var": 8.063022,
+          "feature_extractor.8.weight": 7.79267,
+          "feature_extractor.9.weight": 1.742749,
+          "feature_extractor.9.bias": 0.39131,
+          "feature_extractor.9.running_mean": 6.818483,
+          "feature_extractor.9.running_var": 4.425223,
+          "feature_extractor.13.weight": 9.50064,
+          "feature_extractor.13.bias": 0.244407,
+          "classifier.weight": 3.358584,
+          "classifier.bias": 0.170988
+        }
+      },
+      "epoch_history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.10575,
+          "train_accuracy": 0.962364,
+          "val_loss": 0.121704,
+          "val_accuracy": 0.968423,
+          "val_macro_f1_present": 0.681228,
+          "val_macro_f1_all7": 0.681228,
+          "epoch_seconds": 21.23
+        }
+      ],
+      "final_val_accuracy": 0.968423,
+      "final_val_loss": 0.121704,
+      "final_val_macro_f1_present": 0.681228,
+      "final_val_precision_macro_present": 0.712276,
+      "final_val_recall_macro_present": 0.793448,
+      "final_val_macro_f1_all7": 0.681228,
+      "present_val_classes": [
+        "BENIGN",
+        "DDoS",
+        "DoS",
+        "PortScan",
+        "BruteForce",
+        "WebAttack",
+        "Bot"
+      ],
+      "zero_support_val_classes": [],
+      "per_class_val_metrics": {
+        "BENIGN": {
+          "class_id": 0,
+          "precision": 0.010435,
+          "recall": 1.0,
+          "f1": 0.020654,
+          "support": 6
+        },
+        "DDoS": {
+          "class_id": 1,
+          "precision": 0.999482,
+          "recall": 0.998891,
+          "f1": 0.999186,
+          "support": 13524
+        },
+        "DoS": {
+          "class_id": 2,
+          "precision": 1.0,
+          "recall": 0.894155,
+          "f1": 0.94412,
+          "support": 1899
+        },
+        "PortScan": {
+          "class_id": 3,
+          "precision": 1.0,
+          "recall": 0.968804,
+          "f1": 0.984155,
+          "support": 2308
+        },
+        "BruteForce": {
+          "class_id": 4,
+          "precision": 0.99,
+          "recall": 0.782609,
+          "f1": 0.874172,
+          "support": 253
+        },
+        "WebAttack": {
+          "class_id": 5,
+          "precision": 0.986014,
+          "recall": 0.909677,
+          "f1": 0.946309,
+          "support": 155
+        },
+        "Bot": {
+          "class_id": 6,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 223
+        }
+      },
+      "runtime_seconds": 21.23,
+      "hardware": {
+        "device": "cuda",
+        "process_rss_mb": 2774.53,
+        "system_total_ram_gb": 7.34,
+        "system_available_ram_gb": 0.7,
+        "gpu_name": "NVIDIA GeForce RTX 3050 Laptop GPU",
+        "gpu_total_vram_mb": 4095.5,
+        "gpu_free_vram_mb": 3229.7,
+        "gpu_peak_allocated_mb": 22.8,
+        "gpu_peak_reserved_mb": 44.0,
+        "peak_process_rss_mb": 2774.53
+      },
+      "checkpoint_path": "models/phase5/alpha_0.5/client_4.pt",
+      "checkpoint_size_kb": 151.62
+    }
+  ],
+  "dataset_source": "full"
+}

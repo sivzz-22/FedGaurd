@@ -187,6 +187,20 @@ training:
   min_delta: 0.0005
   checkpoint_path: "models/phase4_cnn1d_dev100k_best.pt"
 
+client_training:
+  num_clients: 5
+  default_alpha: 0.5
+  supported_alphas: [1.0, 0.5, 0.1]
+  seed: 42
+  local_epochs: 1
+  batch_size: 32
+  eval_batch_size: 256
+  optimizer: "adamw"
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  device: "auto"
+  save_root: "models/phase5"
+
 hardware:
   device: "auto" # "auto" (cuda if available else cpu), "cuda", or "cpu"
   num_clients: 5
