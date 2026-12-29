@@ -1,0 +1,87 @@
+{
+  "final_classes": [
+    "BENIGN",
+    "DDoS",
+    "DoS",
+    "PortScan",
+    "BruteForce",
+    "WebAttack",
+    "Bot"
+  ],
+  "class_to_id": {
+    "BENIGN": 0,
+    "DDoS": 1,
+    "DoS": 2,
+    "PortScan": 3,
+    "BruteForce": 4,
+    "WebAttack": 5,
+    "Bot": 6
+  },
+  "id_to_class": {
+    "0": "BENIGN",
+    "1": "DDoS",
+    "2": "DoS",
+    "3": "PortScan",
+    "4": "BruteForce",
+    "5": "WebAttack",
+    "6": "Bot"
+  },
+  "raw_to_final_mapping": {
+    "BENIGN": "BENIGN",
+    "DDoS": "DDoS",
+    "DoS Hulk": "DoS",
+    "DoS GoldenEye": "DoS",
+    "DoS slowloris": "DoS",
+    "DoS Slowhttptest": "DoS",
+    "PortScan": "PortScan",
+    "FTP-Patator": "BruteForce",
+    "SSH-Patator": "BruteForce",
+    "Web Attack Brute Force": "WebAttack",
+    "Web Attack XSS": "WebAttack",
+    "Bot": "Bot"
+  },
+  "excluded_labels": [
+    "Heartbleed",
+    "Infiltration",
+    "Web Attack Sql Injection"
+  ],
+  "raw_label_counts": {
+    "BENIGN": 2273097,
+    "DoS Hulk": 231073,
+    "PortScan": 158930,
+    "DDoS": 128027,
+    "DoS GoldenEye": 10293,
+    "FTP-Patator": 7938,
+    "SSH-Patator": 5897,
+    "DoS slowloris": 5796,
+    "DoS Slowhttptest": 5499,
+    "Bot": 1966,
+    "Web Attack � Brute Force": 1507,
+    "Web Attack � XSS": 652,
+    "Infiltration": 36,
+    "Web Attack � Sql Injection": 21,
+    "Heartbleed": 11
+  },
+  "normalized_label_counts": {
+    "BENIGN": 2273097,
+    "DoS Hulk": 231073,
+    "PortScan": 158930,
+    "DDoS": 128027,
+    "DoS GoldenEye": 10293,
+    "FTP-Patator": 7938,
+    "SSH-Patator": 5897,
+    "DoS slowloris": 5796,
+    "DoS Slowhttptest": 5499,
+    "Bot": 1966,
+    "Web Attack Brute Force": 1507,
+    "Web Attack XSS": 652,
+    "Infiltration": 36,
+    "Web Attack Sql Injection": 21,
+    "Heartbleed": 11
+  },
+  "excluded_label_counts": {
+    "Infiltration": 36,
+    "Web Attack Sql Injection": 21,
+    "Heartbleed": 11
+  }
+}

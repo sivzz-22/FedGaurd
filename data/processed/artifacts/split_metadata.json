@@ -1,0 +1,131 @@
+{
+  "seed": 42,
+  "ratios": {
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "sizes": {
+    "train": 1748625,
+    "val": 374642,
+    "test": 374619
+  },
+  "total_deduplicated_rows": 2497886,
+  "fitted_exclusively_on": "train",
+  "imputer_n_samples_fit": 1748625,
+  "scaler_n_samples_seen": 1748625,
+  "deduplication": {
+    "input_rows": 2830675,
+    "unique_feature_vectors": 2498756,
+    "same_label_duplicates_dropped": 325494,
+    "conflicting_feature_groups": 719,
+    "conflicting_rows_dropped": 7144,
+    "kept_rows": 2498037
+  },
+  "post_scaling_cross_split_collisions_removed": {
+    "val_removed_vs_train": 64,
+    "test_removed_vs_train_val": 87
+  },
+  "subsets": {
+    "dev_100k": {
+      "name": "dev_100k",
+      "requested_total_samples": 100000,
+      "min_class_samples_total": 1000,
+      "actual_total_samples": 99999,
+      "split_sizes": {
+        "train": 69999,
+        "val": 15000,
+        "test": 15000
+      },
+      "class_counts_by_split": {
+        "train": {
+          "BENIGN": 56602,
+          "DDoS": 3513,
+          "DoS": 5302,
+          "PortScan": 2482,
+          "BruteForce": 700,
+          "WebAttack": 700,
+          "Bot": 700
+        },
+        "val": {
+          "BENIGN": 12129,
+          "DDoS": 753,
+          "DoS": 1136,
+          "PortScan": 532,
+          "BruteForce": 150,
+          "WebAttack": 150,
+          "Bot": 150
+        },
+        "test": {
+          "BENIGN": 12129,
+          "DDoS": 753,
+          "DoS": 1136,
+          "PortScan": 532,
+          "BruteForce": 150,
+          "WebAttack": 150,
+          "Bot": 150
+        }
+      },
+      "class_counts_total": {
+        "BENIGN": 80860,
+        "DDoS": 5019,
+        "DoS": 7574,
+        "PortScan": 3546,
+        "BruteForce": 1000,
+        "WebAttack": 1000,
+        "Bot": 1000
+      },
+      "seed": 42
+    },
+    "dev_300k": {
+      "name": "dev_300k",
+      "requested_total_samples": 300000,
+      "min_class_samples_total": 2000,
+      "actual_total_samples": 300001,
+      "split_sizes": {
+        "train": 210001,
+        "val": 45000,
+        "test": 45000
+      },
+      "class_counts_by_split": {
+        "train": {
+          "BENIGN": 171667,
+          "DDoS": 10622,
+          "DoS": 16049,
+          "PortScan": 7496,
+          "BruteForce": 1400,
+          "WebAttack": 1400,
+          "Bot": 1367
+        },
+        "val": {
+          "BENIGN": 36786,
+          "DDoS": 2276,
+          "DoS": 3439,
+          "PortScan": 1606,
+          "BruteForce": 300,
+          "WebAttack": 300,
+          "Bot": 293
+        },
+        "test": {
+          "BENIGN": 36786,
+          "DDoS": 2276,
+          "DoS": 3439,
+          "PortScan": 1606,
+          "BruteForce": 300,
+          "WebAttack": 300,
+          "Bot": 293
+        }
+      },
+      "class_counts_total": {
+        "BENIGN": 245239,
+        "DDoS": 15174,
+        "DoS": 22927,
+        "PortScan": 10708,
+        "BruteForce": 2000,
+        "WebAttack": 2000,
+        "Bot": 1953
+      },
+      "seed": 42
+    }
+  }
+}

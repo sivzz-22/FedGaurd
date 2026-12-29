@@ -1,0 +1,22 @@
+{
+  "python": "3.12.5",
+  "torch": "2.14.1+cu126",
+  "cuda_available": true,
+  "cuda_version": "12.6",
+  "device_name": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "vram_total_mb": 4095.5,
+  "packages": {
+    "numpy": "2.6.0",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.10.0",
+    "streamlit": "1.69.0",
+    "plotly": "6.9.0",
+    "matplotlib": "3.11.2",
+    "pyyaml": "6.0.5",
+    "joblib": "1.6.0",
+    "psutil": "7.2.2",
+    "pytest": "9.2.0"
+  },
+  "cpu_smoke_ok": true,
+  "cuda_smoke_ok": true
+}

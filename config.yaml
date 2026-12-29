@@ -1,0 +1,154 @@
+# FedGuard - Configuration
+# Complete Phase 1 + Phase 2 configuration.
+# Subsequent phases will populate model and FL experiment sections.
+
+project:
+  name: FedGuard
+  description: "Federated Learning-Based Multi-Class Network Intrusion Detection System"
+  seed: 42
+
+paths:
+  raw_data_dir: "data/raw"
+  processed_data_dir: "data/processed"
+  artifacts_dir: "data/processed/artifacts"
+  subsets_dir: "data/processed/subsets"
+  reports_dir: "reports"
+  models_dir: "models"
+  logs_dir: "logs"
+
+dataset:
+  hf_repo_id: "c01dsnap/CIC-IDS2017"
+  hf_revision: "main"
+  expected_files:
+    - "Monday-WorkingHours.pcap_ISCX.csv"
+    - "Tuesday-WorkingHours.pcap_ISCX.csv"
+    - "Wednesday-workingHours.pcap_ISCX.csv"
+    - "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv"
+    - "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv"
+    - "Friday-WorkingHours-Morning.pcap_ISCX.csv"
+    - "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+    - "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv"
+  metadata_files:
+    - "README.md"
+    - "LICENSE"
+  inspection_chunk_size: 50000
+
+preprocessing:
+  chunk_size: 50000
+  label_column: "Label"
+
+  # Stable ordered list of the 7 final target classes (index == class ID).
+  final_classes:
+    - "BENIGN"
+    - "DDoS"
+    - "DoS"
+    - "PortScan"
+    - "BruteForce"
+    - "WebAttack"
+    - "Bot"
+
+  # Mapping from normalized raw label string -> final class name (or null to exclude).
+  # Corrupted U+FFFD / dash variants in Web Attack labels are normalized before lookup.
+  label_mapping:
+    "BENIGN": "BENIGN"
+    "DDoS": "DDoS"
+    "DoS Hulk": "DoS"
+    "DoS GoldenEye": "DoS"
+    "DoS slowloris": "DoS"
+    "DoS Slowhttptest": "DoS"
+    "PortScan": "PortScan"
+    "FTP-Patator": "BruteForce"
+    "SSH-Patator": "BruteForce"
+    "Web Attack Brute Force": "WebAttack"
+    "Web Attack XSS": "WebAttack"
+    "Bot": "Bot"
+
+  excluded_labels:
+    - "Infiltration"
+    - "Heartbleed"
+    - "Web Attack Sql Injection"
+
+  # Duplicate column emitted by pandas when two raw headers are both 'Fwd Header Length'.
+  duplicate_columns_to_drop:
+    - "Fwd Header Length.1"
+
+  # Constant zero-variance features confirmed in Phase 1 inspection.
+  constant_columns_to_drop:
+    - "Bwd Avg Bulk Rate"
+    - "Bwd Avg Bytes/Bulk"
+    - "Bwd Avg Packets/Bulk"
+    - "Bwd PSH Flags"
+    - "Bwd URG Flags"
+    - "Fwd Avg Bulk Rate"
+    - "Fwd Avg Bytes/Bulk"
+    - "Fwd Avg Packets/Bulk"
+
+  # Optional feature-ablation toggle (kept as input feature initially).
+  drop_destination_port: false
+  destination_port_column: "Destination Port"
+
+  # Feature-specific cleaning rules:
+  # 1) Replace invalid negative values (< 0) with NaN, then impute with train-only median.
+  non_negative_columns:
+    - "Flow Duration"
+    - "Flow Bytes/s"
+    - "Flow Packets/s"
+    - "Fwd Packets/s"
+    - "Bwd Packets/s"
+    - "Flow IAT Mean"
+    - "Flow IAT Std"
+    - "Flow IAT Max"
+    - "Flow IAT Min"
+    - "Fwd IAT Total"
+    - "Fwd IAT Mean"
+    - "Fwd IAT Std"
+    - "Fwd IAT Max"
+    - "Fwd IAT Min"
+    - "Bwd IAT Total"
+    - "Bwd IAT Mean"
+    - "Bwd IAT Std"
+    - "Bwd IAT Max"
+    - "Bwd IAT Min"
+    - "Fwd Header Length"
+    - "Bwd Header Length"
+    - "min_seg_size_forward"
+
+  # 2) Preserve -1 sentinel values in TCP initial window size columns.
+  sentinel_neg_one_columns:
+    - "Init_Win_bytes_forward"
+    - "Init_Win_bytes_backward"
+
+  # Deduplication before splitting (prevents exact duplicates leaking across splits).
+  deduplicate: true
+
+  # Stratified train / validation / test split ratios (must sum to 1.0).
+  splits:
+    train_ratio: 0.70
+    val_ratio: 0.15
+    test_ratio: 0.15
+
+  # Scaling & imputation (ALWAYS fitted exclusively on training partition).
+  imputer_strategy: "median"
+  scaler_type: "standard" # StandardScaler
+
+  # Configurable stratified development subsets (total samples across train/val/test).
+  # Minority classes below proportional share are preserved up to min_class_samples
+  # (or full available count in each split, whichever is smaller).
+  subsets:
+    - name: "dev_100k"
+      total_samples: 100000
+      min_class_samples_total: 1000
+    - name: "dev_300k"
+      total_samples: 300000
+      min_class_samples_total: 2000
+
+  # Minimum acceptable samples per class across the full processed dataset.
+  min_samples_per_class: 500
+
+hardware:
+  device: "auto" # "auto" (cuda if available else cpu), "cuda", or "cpu"
+  num_clients: 5
+  num_rounds: 5
+  local_epochs: 1
+  batch_size: 32
+  dirichlet_alpha: 0.5

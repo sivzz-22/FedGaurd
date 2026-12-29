@@ -1,0 +1,56 @@
+{
+  "system_total_ram_gb": 7.34,
+  "peak_process_rss_mb": 991.62,
+  "total_runtime_seconds": 70.35,
+  "stages": [
+    {
+      "stage": "start",
+      "rss_mb": 163.37
+    },
+    {
+      "stage": "after_pass1_staging",
+      "rss_mb": 991.62,
+      "elapsed_s": 38.75
+    },
+    {
+      "stage": "after_deduplication",
+      "rss_mb": 968.02,
+      "elapsed_s": 45.0
+    },
+    {
+      "stage": "after_split",
+      "rss_mb": 971.43,
+      "elapsed_s": 46.73
+    },
+    {
+      "stage": "after_imputer_fit",
+      "rss_mb": 971.47,
+      "elapsed_s": 50.22
+    },
+    {
+      "stage": "after_scaler_fit",
+      "rss_mb": 971.49,
+      "elapsed_s": 52.15
+    },
+    {
+      "stage": "after_writing_splits",
+      "rss_mb": 207.89,
+      "elapsed_s": 56.04
+    },
+    {
+      "stage": "after_subsets",
+      "rss_mb": 212.62,
+      "elapsed_s": 70.35
+    }
+  ],
+  "disk_usage_mb": {
+    "X_train.npy_mb": 460.26,
+    "X_val.npy_mb": 98.61,
+    "X_test.npy_mb": 98.61,
+    "y_train.npy_mb": 1.67,
+    "y_val.npy_mb": 0.36,
+    "y_test.npy_mb": 0.36,
+    "subset_dev_100k_total_mb": 26.74,
+    "subset_dev_300k_total_mb": 80.23
+  }
+}

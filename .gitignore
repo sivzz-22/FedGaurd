@@ -1,0 +1,31 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Raw dataset files (large CSVs; reproduce via scripts/download_dataset.py)
+data/raw/*.csv
+data/raw/*.part
+
+# Processed binary arrays & subsets (reproduce via scripts/run_preprocessing.py)
+data/processed/*.npy
+data/processed/*.dat
+data/processed/subsets/
+data/processed/artifacts/*.joblib
+
+# Model checkpoints & runtime logs (generated during training phases)
+models/*.pt
+models/*.pth
+logs/
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

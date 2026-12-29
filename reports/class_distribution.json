@@ -1,0 +1,74 @@
+{
+  "pre_dedup_mapped": {
+    "BENIGN": 2273097,
+    "DoS": 252661,
+    "PortScan": 158930,
+    "DDoS": 128027,
+    "BruteForce": 13835,
+    "WebAttack": 2159,
+    "Bot": 1966
+  },
+  "post_dedup_total": {
+    "BENIGN": 2072842,
+    "DDoS": 128013,
+    "DoS": 193549,
+    "PortScan": 90255,
+    "BruteForce": 9152,
+    "WebAttack": 2122,
+    "Bot": 1953
+  },
+  "by_split": {
+    "train": {
+      "BENIGN": 1451071,
+      "DDoS": 89609,
+      "DoS": 135507,
+      "PortScan": 63179,
+      "BruteForce": 6406,
+      "WebAttack": 1486,
+      "Bot": 1367
+    },
+    "val": {
+      "BENIGN": 310889,
+      "DDoS": 19202,
+      "DoS": 29029,
+      "PortScan": 13538,
+      "BruteForce": 1373,
+      "WebAttack": 318,
+      "Bot": 293
+    },
+    "test": {
+      "BENIGN": 310882,
+      "DDoS": 19202,
+      "DoS": 29013,
+      "PortScan": 13538,
+      "BruteForce": 1373,
+      "WebAttack": 318,
+      "Bot": 293
+    }
+  },
+  "excluded": {
+    "Infiltration": 36,
+    "Web Attack Sql Injection": 21,
+    "Heartbleed": 11
+  },
+  "subsets": {
+    "dev_100k": {
+      "BENIGN": 80860,
+      "DDoS": 5019,
+      "DoS": 7574,
+      "PortScan": 3546,
+      "BruteForce": 1000,
+      "WebAttack": 1000,
+      "Bot": 1000
+    },
+    "dev_300k": {
+      "BENIGN": 245239,
+      "DDoS": 15174,
+      "DoS": 22927,
+      "PortScan": 10708,
+      "BruteForce": 2000,
+      "WebAttack": 2000,
+      "Bot": 1953
+    }
+  }
+}
