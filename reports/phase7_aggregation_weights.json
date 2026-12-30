@@ -1,0 +1,1366 @@
+{
+  "dataset_source": "full",
+  "alpha": 0.5,
+  "rounds": [
+    {
+      "round": 1,
+      "shared_extractor_weights": [
+        0.1130356709,
+        0.0687014082,
+        0.2430950032,
+        0.4789082851,
+        0.0962596326
+      ],
+      "zero_support_class_names": [],
+      "per_class": {
+        "BENIGN": {
+          "class_id": 0,
+          "client_class_counts": [
+            162031,
+            75859,
+            393210,
+            717677,
+            102294
+          ],
+          "total_class_samples": 1451071,
+          "eligible_client_ids": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "num_contributing_clients": 5,
+          "class_aware_weights": [
+            0.1116630406,
+            0.0522779382,
+            0.2709791595,
+            0.4945843449,
+            0.0704955168
+          ],
+          "fedavg_sample_weights_for_comparison": [
+            0.1130356709,
+            0.0687014082,
+            0.2430950032,
+            0.4789082851,
+            0.0962596326
+          ],
+          "weight_sum": 1.0,
+          "retained_previous_global": false,
+          "classifier_row_l2_delta": 0.574318,
+          "classifier_bias_abs_delta": 0.079433
+        },
+        "DDoS": {
+          "class_id": 1,
+          "client_class_counts": [
+            3139,
+            13950,
+            16390,
+            16378,
+            39752
+          ],
+          "total_class_samples": 89609,
+          "eligible_client_ids": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "num_contributing_clients": 5,
+          "class_aware_weights": [
+            0.0350299635,
+            0.1556763272,
+            0.1829057349,
+            0.1827718198,
+            0.4436161546
+          ],
+          "fedavg_sample_weights_for_comparison": [
+            0.1130356709,
+            0.0687014082,
+            0.2430950032,
+            0.4789082851,
+            0.0962596326
+          ],
+          "weight_sum": 1.0,
+          "retained_previous_global": false,
+          "classifier_row_l2_delta": 1.15003,
+          "classifier_bias_abs_delta": 0.036735
+        },
+        "DoS": {
+          "class_id": 2,
+          "client_class_counts": [
+            26072,
+            2960,
+            238,
+            93266,
+            12971
+          ],
+          "total_class_samples": 135507,
+          "eligible_client_ids": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "num_contributing_clients": 5,
+          "class_aware_weights": [
+            0.1924033445,
+            0.02184389,
+            0.0017563668,
+            0.6882744065,
+            0.0957219922
+          ],
+          "fedavg_sample_weights_for_comparison": [
+            0.1130356709,
+            0.0687014082,
+            0.2430950032,
+            0.4789082851,
+            0.0962596326
+          ],
+          "weight_sum": 1.0,
+          "retained_previous_global": false,
+          "classifier_row_l2_delta": 1.321343,
+          "classifier_bias_abs_delta": 0.072733
+        },
+        "PortScan": {
+          "class_id": 3,
+          "client_class_counts": [
+            4666,
+            25524,
+            14503,
+            7679,
+            10807
+          ],
+          "total_class_samples": 63179,
+          "eligible_client_ids": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "num_contributing_clients": 5,
+          "class_aware_weights": [
+            0.0738536539,
+            0.4039949983,
+            0.229554124,
+            0.1215435509,
+            0.1710536729
+          ],
+          "fedavg_sample_weights_for_comparison": [
+            0.1130356709,
+            0.0687014082,
+            0.2430950032,
+            0.4789082851,
+            0.0962596326
+          ],
+          "weight_sum": 1.0,
+          "retained_previous_global": false,
+          "classifier_row_l2_delta": 1.1059,
+          "classifier_bias_abs_delta": 0.078229
+        },
+        "BruteForce": {
+          "class_id": 4,
+          "client_class_counts": [
+            1203,
+            1606,
+            59,
+            2316,
+            1222
+          ],
+          "total_class_samples": 6406,
+          "eligible_client_ids": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "num_contributing_clients": 5,
+          "class_aware_weights": [
+            0.1877926943,
+            0.2507024664,
+            0.0092101155,
+            0.3615360599,
+            0.1907586638
+          ],
+          "fedavg_sample_weights_for_comparison": [
+            0.1130356709,
+            0.0687014082,
+            0.2430950032,
+            0.4789082851,
+            0.0962596326
+          ],
+          "weight_sum": 1.0,
+          "retained_previous_global": false,
+          "classifier_row_l2_delta": 1.776284,
+          "classifier_bias_abs_delta": 0.118161
+        },
+        "WebAttack": {
+          "class_id": 5,
+          "client_class_counts": [
+            3,
+            135,
+            137,
+            114,
+            1097
+          ],
+          "total_class_samples": 1486,
+          "eligible_client_ids": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "num_contributing_clients": 5,
+          "class_aware_weights": [
+            0.0020188425,
+            0.0908479139,
+            0.0921938089,
+            0.0767160162,
+            0.7382234186
+          ],
+          "fedavg_sample_weights_for_comparison": [
+            0.1130356709,
+            0.0687014082,
+            0.2430950032,
+            0.4789082851,
+            0.0962596326
+          ],
+          "weight_sum": 1.0,
+          "retained_previous_global": false,
+          "classifier_row_l2_delta": 1.017868,
+          "classifier_bias_abs_delta": 0.042276
+        },
+        "Bot": {
+          "class_id": 6,
+          "client_class_counts": [
+            543,
+            99,
+            545,
+            1,
+            179
+          ],
+          "total_class_samples": 1367,
+          "eligible_client_ids": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "num_contributing_clients": 5,
+          "class_aware_weights": [
+            0.3972201902,
+            0.0724213606,
+            0.398683248,
+            0.0007315289,
+            0.1309436723
+          ],
+          "fedavg_sample_weights_for_comparison": [
+            0.1130356709,
+            0.0687014082,
+            0.2430950032,
+            0.4789082851,
+            0.0962596326
+          ],
+          "weight_sum": 1.0,
+          "retained_previous_global": false,
+          "classifier_row_l2_delta": 1.353159,
+          "classifier_bias_abs_delta": 0.129205
+        }
+      }
+    },
+    {
+      "round": 2,
+      "shared_extractor_weights": [
+        0.1130356709,
+        0.0687014082,
+        0.2430950032,
+        0.4789082851,
+        0.0962596326
+      ],
+      "zero_support_class_names": [],
+      "per_class": {
+        "BENIGN": {
+          "class_id": 0,
+          "client_class_counts": [
+            162031,
+            75859,
+            393210,
+            717677,
+            102294
+          ],
+          "total_class_samples": 1451071,
+          "eligible_client_ids": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "num_contributing_clients": 5,
+          "class_aware_weights": [
+            0.1116630406,
+            0.0522779382,
+            0.2709791595,
+            0.4945843449,
+            0.0704955168
+          ],
+          "fedavg_sample_weights_for_comparison": [
+            0.1130356709,
+            0.0687014082,
+            0.2430950032,
+            0.4789082851,
+            0.0962596326
+          ],
+          "weight_sum": 1.0,
+          "retained_previous_global": false,
+          "classifier_row_l2_delta": 0.668848,
+          "classifier_bias_abs_delta": 0.076458
+        },
+        "DDoS": {
+          "class_id": 1,
+          "client_class_counts": [
+            3139,
+            13950,
+            16390,
+            16378,
+            39752
+          ],
+          "total_class_samples": 89609,
+          "eligible_client_ids": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "num_contributing_clients": 5,
+          "class_aware_weights": [
+            0.0350299635,
+            0.1556763272,
+            0.1829057349,
+            0.1827718198,
+            0.4436161546
+          ],
+          "fedavg_sample_weights_for_comparison": [
+            0.1130356709,
+            0.0687014082,
+            0.2430950032,
+            0.4789082851,
+            0.0962596326
+          ],
+          "weight_sum": 1.0,
+          "retained_previous_global": false,
+          "classifier_row_l2_delta": 0.927003,
+          "classifier_bias_abs_delta": 0.063554
+        },
+        "DoS": {
+          "class_id": 2,
+          "client_class_counts": [
+            26072,
+            2960,
+            238,
+            93266,
+            12971
+          ],
+          "total_class_samples": 135507,
+          "eligible_client_ids": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "num_contributing_clients": 5,
+          "class_aware_weights": [
+            0.1924033445,
+            0.02184389,
+            0.0017563668,
+            0.6882744065,
+            0.0957219922
+          ],
+          "fedavg_sample_weights_for_comparison": [
+            0.1130356709,
+            0.0687014082,
+            0.2430950032,
+            0.4789082851,
+            0.0962596326
+          ],
+          "weight_sum": 1.0,
+          "retained_previous_global": false,
+          "classifier_row_l2_delta": 1.123827,
+          "classifier_bias_abs_delta": 0.103776
+        },
+        "PortScan": {
+          "class_id": 3,
+          "client_class_counts": [
+            4666,
+            25524,
+            14503,
+            7679,
+            10807
+          ],
+          "total_class_samples": 63179,
+          "eligible_client_ids": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "num_contributing_clients": 5,
+          "class_aware_weights": [
+            0.0738536539,
+            0.4039949983,
+            0.229554124,
+            0.1215435509,
+            0.1710536729
+          ],
+          "fedavg_sample_weights_for_comparison": [
+            0.1130356709,
+            0.0687014082,
+            0.2430950032,
+            0.4789082851,
+            0.0962596326
+          ],
+          "weight_sum": 1.0,
+          "retained_previous_global": false,
+          "classifier_row_l2_delta": 0.984525,
+          "classifier_bias_abs_delta": 0.076118
+        },
+        "BruteForce": {
+          "class_id": 4,
+          "client_class_counts": [
+            1203,
+            1606,
+            59,
+            2316,
+            1222
+          ],
+          "total_class_samples": 6406,
+          "eligible_client_ids": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "num_contributing_clients": 5,
+          "class_aware_weights": [
+            0.1877926943,
+            0.2507024664,
+            0.0092101155,
+            0.3615360599,
+            0.1907586638
+          ],
+          "fedavg_sample_weights_for_comparison": [
+            0.1130356709,
+            0.0687014082,
+            0.2430950032,
+            0.4789082851,
+            0.0962596326
+          ],
+          "weight_sum": 1.0,
+          "retained_previous_global": false,
+          "classifier_row_l2_delta": 1.6617,
+          "classifier_bias_abs_delta": 0.112572
+        },
+        "WebAttack": {
+          "class_id": 5,
+          "client_class_counts": [
+            3,
+            135,
+            137,
+            114,
+            1097
+          ],
+          "total_class_samples": 1486,
+          "eligible_client_ids": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "num_contributing_clients": 5,
+          "class_aware_weights": [
+            0.0020188425,
+            0.0908479139,
+            0.0921938089,
+            0.0767160162,
+            0.7382234186
+          ],
+          "fedavg_sample_weights_for_comparison": [
+            0.1130356709,
+            0.0687014082,
+            0.2430950032,
+            0.4789082851,
+            0.0962596326
+          ],
+          "weight_sum": 1.0,
+          "retained_previous_global": false,
+          "classifier_row_l2_delta": 1.097794,
+          "classifier_bias_abs_delta": 0.030602
+        },
+        "Bot": {
+          "class_id": 6,
+          "client_class_counts": [
+            543,
+            99,
+            545,
+            1,
+            179
+          ],
+          "total_class_samples": 1367,
+          "eligible_client_ids": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "num_contributing_clients": 5,
+          "class_aware_weights": [
+            0.3972201902,
+            0.0724213606,
+            0.398683248,
+            0.0007315289,
+            0.1309436723
+          ],
+          "fedavg_sample_weights_for_comparison": [
+            0.1130356709,
+            0.0687014082,
+            0.2430950032,
+            0.4789082851,
+            0.0962596326
+          ],
+          "weight_sum": 1.0,
+          "retained_previous_global": false,
+          "classifier_row_l2_delta": 1.882457,
+          "classifier_bias_abs_delta": 0.201781
+        }
+      }
+    },
+    {
+      "round": 3,
+      "shared_extractor_weights": [
+        0.1130356709,
+        0.0687014082,
+        0.2430950032,
+        0.4789082851,
+        0.0962596326
+      ],
+      "zero_support_class_names": [],
+      "per_class": {
+        "BENIGN": {
+          "class_id": 0,
+          "client_class_counts": [
+            162031,
+            75859,
+            393210,
+            717677,
+            102294
+          ],
+          "total_class_samples": 1451071,
+          "eligible_client_ids": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "num_contributing_clients": 5,
+          "class_aware_weights": [
+            0.1116630406,
+            0.0522779382,
+            0.2709791595,
+            0.4945843449,
+            0.0704955168
+          ],
+          "fedavg_sample_weights_for_comparison": [
+            0.1130356709,
+            0.0687014082,
+            0.2430950032,
+            0.4789082851,
+            0.0962596326
+          ],
+          "weight_sum": 1.0,
+          "retained_previous_global": false,
+          "classifier_row_l2_delta": 0.547647,
+          "classifier_bias_abs_delta": 0.093185
+        },
+        "DDoS": {
+          "class_id": 1,
+          "client_class_counts": [
+            3139,
+            13950,
+            16390,
+            16378,
+            39752
+          ],
+          "total_class_samples": 89609,
+          "eligible_client_ids": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "num_contributing_clients": 5,
+          "class_aware_weights": [
+            0.0350299635,
+            0.1556763272,
+            0.1829057349,
+            0.1827718198,
+            0.4436161546
+          ],
+          "fedavg_sample_weights_for_comparison": [
+            0.1130356709,
+            0.0687014082,
+            0.2430950032,
+            0.4789082851,
+            0.0962596326
+          ],
+          "weight_sum": 1.0,
+          "retained_previous_global": false,
+          "classifier_row_l2_delta": 0.744324,
+          "classifier_bias_abs_delta": 0.073198
+        },
+        "DoS": {
+          "class_id": 2,
+          "client_class_counts": [
+            26072,
+            2960,
+            238,
+            93266,
+            12971
+          ],
+          "total_class_samples": 135507,
+          "eligible_client_ids": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "num_contributing_clients": 5,
+          "class_aware_weights": [
+            0.1924033445,
+            0.02184389,
+            0.0017563668,
+            0.6882744065,
+            0.0957219922
+          ],
+          "fedavg_sample_weights_for_comparison": [
+            0.1130356709,
+            0.0687014082,
+            0.2430950032,
+            0.4789082851,
+            0.0962596326
+          ],
+          "weight_sum": 1.0,
+          "retained_previous_global": false,
+          "classifier_row_l2_delta": 1.285355,
+          "classifier_bias_abs_delta": 0.136429
+        },
+        "PortScan": {
+          "class_id": 3,
+          "client_class_counts": [
+            4666,
+            25524,
+            14503,
+            7679,
+            10807
+          ],
+          "total_class_samples": 63179,
+          "eligible_client_ids": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "num_contributing_clients": 5,
+          "class_aware_weights": [
+            0.0738536539,
+            0.4039949983,
+            0.229554124,
+            0.1215435509,
+            0.1710536729
+          ],
+          "fedavg_sample_weights_for_comparison": [
+            0.1130356709,
+            0.0687014082,
+            0.2430950032,
+            0.4789082851,
+            0.0962596326
+          ],
+          "weight_sum": 1.0,
+          "retained_previous_global": false,
+          "classifier_row_l2_delta": 1.048283,
+          "classifier_bias_abs_delta": 0.058798
+        },
+        "BruteForce": {
+          "class_id": 4,
+          "client_class_counts": [
+            1203,
+            1606,
+            59,
+            2316,
+            1222
+          ],
+          "total_class_samples": 6406,
+          "eligible_client_ids": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "num_contributing_clients": 5,
+          "class_aware_weights": [
+            0.1877926943,
+            0.2507024664,
+            0.0092101155,
+            0.3615360599,
+            0.1907586638
+          ],
+          "fedavg_sample_weights_for_comparison": [
+            0.1130356709,
+            0.0687014082,
+            0.2430950032,
+            0.4789082851,
+            0.0962596326
+          ],
+          "weight_sum": 1.0,
+          "retained_previous_global": false,
+          "classifier_row_l2_delta": 1.544767,
+          "classifier_bias_abs_delta": 0.041594
+        },
+        "WebAttack": {
+          "class_id": 5,
+          "client_class_counts": [
+            3,
+            135,
+            137,
+            114,
+            1097
+          ],
+          "total_class_samples": 1486,
+          "eligible_client_ids": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "num_contributing_clients": 5,
+          "class_aware_weights": [
+            0.0020188425,
+            0.0908479139,
+            0.0921938089,
+            0.0767160162,
+            0.7382234186
+          ],
+          "fedavg_sample_weights_for_comparison": [
+            0.1130356709,
+            0.0687014082,
+            0.2430950032,
+            0.4789082851,
+            0.0962596326
+          ],
+          "weight_sum": 1.0,
+          "retained_previous_global": false,
+          "classifier_row_l2_delta": 1.405061,
+          "classifier_bias_abs_delta": 0.033203
+        },
+        "Bot": {
+          "class_id": 6,
+          "client_class_counts": [
+            543,
+            99,
+            545,
+            1,
+            179
+          ],
+          "total_class_samples": 1367,
+          "eligible_client_ids": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "num_contributing_clients": 5,
+          "class_aware_weights": [
+            0.3972201902,
+            0.0724213606,
+            0.398683248,
+            0.0007315289,
+            0.1309436723
+          ],
+          "fedavg_sample_weights_for_comparison": [
+            0.1130356709,
+            0.0687014082,
+            0.2430950032,
+            0.4789082851,
+            0.0962596326
+          ],
+          "weight_sum": 1.0,
+          "retained_previous_global": false,
+          "classifier_row_l2_delta": 1.767274,
+          "classifier_bias_abs_delta": 0.188006
+        }
+      }
+    },
+    {
+      "round": 4,
+      "shared_extractor_weights": [
+        0.1130356709,
+        0.0687014082,
+        0.2430950032,
+        0.4789082851,
+        0.0962596326
+      ],
+      "zero_support_class_names": [],
+      "per_class": {
+        "BENIGN": {
+          "class_id": 0,
+          "client_class_counts": [
+            162031,
+            75859,
+            393210,
+            717677,
+            102294
+          ],
+          "total_class_samples": 1451071,
+          "eligible_client_ids": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "num_contributing_clients": 5,
+          "class_aware_weights": [
+            0.1116630406,
+            0.0522779382,
+            0.2709791595,
+            0.4945843449,
+            0.0704955168
+          ],
+          "fedavg_sample_weights_for_comparison": [
+            0.1130356709,
+            0.0687014082,
+            0.2430950032,
+            0.4789082851,
+            0.0962596326
+          ],
+          "weight_sum": 1.0,
+          "retained_previous_global": false,
+          "classifier_row_l2_delta": 0.576246,
+          "classifier_bias_abs_delta": 0.106304
+        },
+        "DDoS": {
+          "class_id": 1,
+          "client_class_counts": [
+            3139,
+            13950,
+            16390,
+            16378,
+            39752
+          ],
+          "total_class_samples": 89609,
+          "eligible_client_ids": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "num_contributing_clients": 5,
+          "class_aware_weights": [
+            0.0350299635,
+            0.1556763272,
+            0.1829057349,
+            0.1827718198,
+            0.4436161546
+          ],
+          "fedavg_sample_weights_for_comparison": [
+            0.1130356709,
+            0.0687014082,
+            0.2430950032,
+            0.4789082851,
+            0.0962596326
+          ],
+          "weight_sum": 1.0,
+          "retained_previous_global": false,
+          "classifier_row_l2_delta": 0.714938,
+          "classifier_bias_abs_delta": 0.031729
+        },
+        "DoS": {
+          "class_id": 2,
+          "client_class_counts": [
+            26072,
+            2960,
+            238,
+            93266,
+            12971
+          ],
+          "total_class_samples": 135507,
+          "eligible_client_ids": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "num_contributing_clients": 5,
+          "class_aware_weights": [
+            0.1924033445,
+            0.02184389,
+            0.0017563668,
+            0.6882744065,
+            0.0957219922
+          ],
+          "fedavg_sample_weights_for_comparison": [
+            0.1130356709,
+            0.0687014082,
+            0.2430950032,
+            0.4789082851,
+            0.0962596326
+          ],
+          "weight_sum": 1.0,
+          "retained_previous_global": false,
+          "classifier_row_l2_delta": 1.323354,
+          "classifier_bias_abs_delta": 0.117345
+        },
+        "PortScan": {
+          "class_id": 3,
+          "client_class_counts": [
+            4666,
+            25524,
+            14503,
+            7679,
+            10807
+          ],
+          "total_class_samples": 63179,
+          "eligible_client_ids": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "num_contributing_clients": 5,
+          "class_aware_weights": [
+            0.0738536539,
+            0.4039949983,
+            0.229554124,
+            0.1215435509,
+            0.1710536729
+          ],
+          "fedavg_sample_weights_for_comparison": [
+            0.1130356709,
+            0.0687014082,
+            0.2430950032,
+            0.4789082851,
+            0.0962596326
+          ],
+          "weight_sum": 1.0,
+          "retained_previous_global": false,
+          "classifier_row_l2_delta": 1.204306,
+          "classifier_bias_abs_delta": 0.043019
+        },
+        "BruteForce": {
+          "class_id": 4,
+          "client_class_counts": [
+            1203,
+            1606,
+            59,
+            2316,
+            1222
+          ],
+          "total_class_samples": 6406,
+          "eligible_client_ids": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "num_contributing_clients": 5,
+          "class_aware_weights": [
+            0.1877926943,
+            0.2507024664,
+            0.0092101155,
+            0.3615360599,
+            0.1907586638
+          ],
+          "fedavg_sample_weights_for_comparison": [
+            0.1130356709,
+            0.0687014082,
+            0.2430950032,
+            0.4789082851,
+            0.0962596326
+          ],
+          "weight_sum": 1.0,
+          "retained_previous_global": false,
+          "classifier_row_l2_delta": 1.499263,
+          "classifier_bias_abs_delta": 0.031454
+        },
+        "WebAttack": {
+          "class_id": 5,
+          "client_class_counts": [
+            3,
+            135,
+            137,
+            114,
+            1097
+          ],
+          "total_class_samples": 1486,
+          "eligible_client_ids": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "num_contributing_clients": 5,
+          "class_aware_weights": [
+            0.0020188425,
+            0.0908479139,
+            0.0921938089,
+            0.0767160162,
+            0.7382234186
+          ],
+          "fedavg_sample_weights_for_comparison": [
+            0.1130356709,
+            0.0687014082,
+            0.2430950032,
+            0.4789082851,
+            0.0962596326
+          ],
+          "weight_sum": 1.0,
+          "retained_previous_global": false,
+          "classifier_row_l2_delta": 1.594551,
+          "classifier_bias_abs_delta": 0.051424
+        },
+        "Bot": {
+          "class_id": 6,
+          "client_class_counts": [
+            543,
+            99,
+            545,
+            1,
+            179
+          ],
+          "total_class_samples": 1367,
+          "eligible_client_ids": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "num_contributing_clients": 5,
+          "class_aware_weights": [
+            0.3972201902,
+            0.0724213606,
+            0.398683248,
+            0.0007315289,
+            0.1309436723
+          ],
+          "fedavg_sample_weights_for_comparison": [
+            0.1130356709,
+            0.0687014082,
+            0.2430950032,
+            0.4789082851,
+            0.0962596326
+          ],
+          "weight_sum": 1.0,
+          "retained_previous_global": false,
+          "classifier_row_l2_delta": 1.739062,
+          "classifier_bias_abs_delta": 0.183998
+        }
+      }
+    },
+    {
+      "round": 5,
+      "shared_extractor_weights": [
+        0.1130356709,
+        0.0687014082,
+        0.2430950032,
+        0.4789082851,
+        0.0962596326
+      ],
+      "zero_support_class_names": [],
+      "per_class": {
+        "BENIGN": {
+          "class_id": 0,
+          "client_class_counts": [
+            162031,
+            75859,
+            393210,
+            717677,
+            102294
+          ],
+          "total_class_samples": 1451071,
+          "eligible_client_ids": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "num_contributing_clients": 5,
+          "class_aware_weights": [
+            0.1116630406,
+            0.0522779382,
+            0.2709791595,
+            0.4945843449,
+            0.0704955168
+          ],
+          "fedavg_sample_weights_for_comparison": [
+            0.1130356709,
+            0.0687014082,
+            0.2430950032,
+            0.4789082851,
+            0.0962596326
+          ],
+          "weight_sum": 1.0,
+          "retained_previous_global": false,
+          "classifier_row_l2_delta": 0.494739,
+          "classifier_bias_abs_delta": 0.061138
+        },
+        "DDoS": {
+          "class_id": 1,
+          "client_class_counts": [
+            3139,
+            13950,
+            16390,
+            16378,
+            39752
+          ],
+          "total_class_samples": 89609,
+          "eligible_client_ids": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "num_contributing_clients": 5,
+          "class_aware_weights": [
+            0.0350299635,
+            0.1556763272,
+            0.1829057349,
+            0.1827718198,
+            0.4436161546
+          ],
+          "fedavg_sample_weights_for_comparison": [
+            0.1130356709,
+            0.0687014082,
+            0.2430950032,
+            0.4789082851,
+            0.0962596326
+          ],
+          "weight_sum": 1.0,
+          "retained_previous_global": false,
+          "classifier_row_l2_delta": 0.740459,
+          "classifier_bias_abs_delta": 0.02446
+        },
+        "DoS": {
+          "class_id": 2,
+          "client_class_counts": [
+            26072,
+            2960,
+            238,
+            93266,
+            12971
+          ],
+          "total_class_samples": 135507,
+          "eligible_client_ids": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "num_contributing_clients": 5,
+          "class_aware_weights": [
+            0.1924033445,
+            0.02184389,
+            0.0017563668,
+            0.6882744065,
+            0.0957219922
+          ],
+          "fedavg_sample_weights_for_comparison": [
+            0.1130356709,
+            0.0687014082,
+            0.2430950032,
+            0.4789082851,
+            0.0962596326
+          ],
+          "weight_sum": 1.0,
+          "retained_previous_global": false,
+          "classifier_row_l2_delta": 1.216428,
+          "classifier_bias_abs_delta": 0.19428
+        },
+        "PortScan": {
+          "class_id": 3,
+          "client_class_counts": [
+            4666,
+            25524,
+            14503,
+            7679,
+            10807
+          ],
+          "total_class_samples": 63179,
+          "eligible_client_ids": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "num_contributing_clients": 5,
+          "class_aware_weights": [
+            0.0738536539,
+            0.4039949983,
+            0.229554124,
+            0.1215435509,
+            0.1710536729
+          ],
+          "fedavg_sample_weights_for_comparison": [
+            0.1130356709,
+            0.0687014082,
+            0.2430950032,
+            0.4789082851,
+            0.0962596326
+          ],
+          "weight_sum": 1.0,
+          "retained_previous_global": false,
+          "classifier_row_l2_delta": 1.216224,
+          "classifier_bias_abs_delta": 0.056232
+        },
+        "BruteForce": {
+          "class_id": 4,
+          "client_class_counts": [
+            1203,
+            1606,
+            59,
+            2316,
+            1222
+          ],
+          "total_class_samples": 6406,
+          "eligible_client_ids": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "num_contributing_clients": 5,
+          "class_aware_weights": [
+            0.1877926943,
+            0.2507024664,
+            0.0092101155,
+            0.3615360599,
+            0.1907586638
+          ],
+          "fedavg_sample_weights_for_comparison": [
+            0.1130356709,
+            0.0687014082,
+            0.2430950032,
+            0.4789082851,
+            0.0962596326
+          ],
+          "weight_sum": 1.0,
+          "retained_previous_global": false,
+          "classifier_row_l2_delta": 1.467368,
+          "classifier_bias_abs_delta": 0.017338
+        },
+        "WebAttack": {
+          "class_id": 5,
+          "client_class_counts": [
+            3,
+            135,
+            137,
+            114,
+            1097
+          ],
+          "total_class_samples": 1486,
+          "eligible_client_ids": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "num_contributing_clients": 5,
+          "class_aware_weights": [
+            0.0020188425,
+            0.0908479139,
+            0.0921938089,
+            0.0767160162,
+            0.7382234186
+          ],
+          "fedavg_sample_weights_for_comparison": [
+            0.1130356709,
+            0.0687014082,
+            0.2430950032,
+            0.4789082851,
+            0.0962596326
+          ],
+          "weight_sum": 1.0,
+          "retained_previous_global": false,
+          "classifier_row_l2_delta": 1.507912,
+          "classifier_bias_abs_delta": 0.07499
+        },
+        "Bot": {
+          "class_id": 6,
+          "client_class_counts": [
+            543,
+            99,
+            545,
+            1,
+            179
+          ],
+          "total_class_samples": 1367,
+          "eligible_client_ids": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "num_contributing_clients": 5,
+          "class_aware_weights": [
+            0.3972201902,
+            0.0724213606,
+            0.398683248,
+            0.0007315289,
+            0.1309436723
+          ],
+          "fedavg_sample_weights_for_comparison": [
+            0.1130356709,
+            0.0687014082,
+            0.2430950032,
+            0.4789082851,
+            0.0962596326
+          ],
+          "weight_sum": 1.0,
+          "retained_previous_global": false,
+          "classifier_row_l2_delta": 1.83296,
+          "classifier_bias_abs_delta": 0.1756
+        }
+      }
+    }
+  ]
+}

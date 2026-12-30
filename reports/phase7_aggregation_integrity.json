@@ -1,0 +1,9 @@
+{
+  "all_rounds_init_verified": true,
+  "all_rounds_weights_changed": true,
+  "all_rounds_client_states_unmutated": true,
+  "all_shared_weights_sum_to_one": true,
+  "all_class_weights_valid": true,
+  "int_buffer_policy": "max",
+  "bn_buffer_note": "Shared feature extractor floating-point BatchNorm buffers use sample-count-weighted FedAvg in float64; integer num_batches_tracked buffers use elementwise max (matching Phase 6 policy)."
+}

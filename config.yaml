@@ -218,6 +218,23 @@ federated:
   int_buffer_policy: "max" # Explicit BatchNorm num_batches_tracked policy
   save_root: "models/phase6"
 
+fedguard:
+  algorithm: "fedguard_class_aware"
+  num_clients: 5
+  default_alpha: 0.5
+  supported_alphas: [1.0, 0.5, 0.1]
+  num_rounds: 5
+  local_epochs: 1
+  batch_size: 32
+  eval_batch_size: 256
+  optimizer: "adamw"
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  seed: 42
+  device: "auto"
+  int_buffer_policy: "max"
+  save_root: "models/phase7"
+
 hardware:
   device: "auto" # "auto" (cuda if available else cpu), "cuda", or "cpu"
   num_clients: 5
