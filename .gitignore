@@ -21,6 +21,8 @@ data/processed/artifacts/*.joblib
 data/processed/client_partitions/**/*.npz
 
 # Model checkpoints & runtime logs (generated during training phases)
+models/**/*.pt
+models/**/*.pth
 models/*.pt
 models/*.pth
 logs/

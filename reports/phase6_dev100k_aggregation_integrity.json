@@ -1,0 +1,23 @@
+{
+  "all_rounds_init_verified": true,
+  "all_rounds_weights_changed": true,
+  "all_rounds_client_states_unmutated": true,
+  "all_rounds_finite": true,
+  "all_weights_sum_to_one": true,
+  "sample_weights_used": [
+    0.2065458078,
+    0.1952885041,
+    0.1986885527,
+    0.2309890141,
+    0.1684881213
+  ],
+  "sample_counts_used": [
+    14458,
+    13670,
+    13908,
+    16169,
+    11794
+  ],
+  "int_buffer_policy": "max",
+  "bn_buffer_note": "Floating-point BatchNorm buffers (running_mean, running_var) are weighted-averaged using p_k (an approximation, not equivalent to global recomputation); integer num_batches_tracked buffers use deterministic elementwise max."
+}

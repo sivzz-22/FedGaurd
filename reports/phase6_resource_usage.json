@@ -1,0 +1,10 @@
+{
+  "total_experiment_runtime_seconds": 1238.38,
+  "total_local_training_seconds": 1217.13,
+  "total_aggregation_seconds": 0.0335,
+  "peak_process_rss_mb": 2832.47,
+  "peak_gpu_allocated_mb": 22.8,
+  "peak_gpu_reserved_mb": 46.0,
+  "system_total_ram_gb": 7.34,
+  "system_available_ram_gb": 0.84
+}
